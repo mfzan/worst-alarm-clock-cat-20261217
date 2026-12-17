@@ -275,9 +275,9 @@ def draw():
         thick_line(pts, 6, (255, 240, 220))
 
     # ---- the clock's bells, worn as earmuffs (gold domes + band)
-    thick_line(bezier((492, 392), (520, 318), (612, 318), (642, 392), 36), 15, INK)
-    thick_line(bezier((492, 392), (520, 318), (612, 318), (642, 392), 36), 8, RED_DARK)
-    for bx, by in [(488, 412), (646, 412)]:
+    thick_line(bezier((438, 488), (470, 352), (660, 352), (692, 488), 36), 15, INK)
+    thick_line(bezier((438, 488), (470, 352), (660, 352), (692, 488), 36), 8, RED_DARK)
+    for bx, by in [(418, 532), (722, 532)]:
         outlined_ellipse(bx, by, 56, 50, GOLD, INK, 7)
         ellipse(bx - 18, by - 18, 20, 13, (255, 226, 150), rot=-0.6)
         circle(bx, by + 46, 13, GOLD_DARK)
@@ -288,8 +288,8 @@ def draw():
     # hammer: handle + head, clutched to the chest
     thick_line([(640, 800), (612, 668)], 26, INK)
     thick_line([(640, 800), (612, 668)], 16, (170, 116, 70))
-    outlined_ellipse(606, 640, 30, 30, GOLD, INK, 7)
-    circle(596, 628, 10, (255, 226, 150))
+    outlined_ellipse(606, 638, 39, 39, GOLD, INK, 7)
+    circle(592, 622, 13, (255, 226, 150))
     # paws wrapped over it
     outlined_ellipse(588, 716, 52, 40, CAT, INK, 7, rot=0.6)
     outlined_ellipse(660, 748, 52, 40, CAT, INK, 7, rot=-0.6)
@@ -384,7 +384,7 @@ def draw():
     drop(238, 330, 10, WATER)
 
     # ---- giant feather tickling the cat's nose
-    feather = bezier((492, 600), (430, 520), (428, 438), (478, 372), 40)
+    feather = bezier((492, 600), (398, 536), (392, 452), (448, 378), 40)
     # vane: layered leaf shapes along the shaft
     for i in range(4, 40, 3):
         x, y = feather[i]
